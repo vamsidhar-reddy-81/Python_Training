@@ -1,0 +1,11 @@
+#WAP program  for Performing math operations on 2 integer values
+num1 = int(input())
+num2 = int(input())
+print(f"Addition is {num1+num2}")
+print(f"Subtraction is {num1-num2}")
+print(f"Multiplication is {num1*num2}")
+print(f"Float Division is {num1/num2}")
+print(f"Floar Division is {num1//num2}")
+print(f"Modulus Division is {num1%num2}")
+print(f"{num1} power {num2} is {num1**num2}")
+print(f"Exponential is {num1^num2}")
