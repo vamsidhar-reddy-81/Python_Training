@@ -1,4 +1,4 @@
-# 🐍 Python Training
+#  Python Training
 
 A collection of Python programs written during my **10-day Python training program**. This repository covers the fundamentals of Python, from variables, data types and operators to conditional statements and looping, with multiple approaches for several problems.
 
