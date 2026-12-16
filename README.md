@@ -1,26 +1,26 @@
 #  Python Training
- 
+
 A collection of Python programs written during my **10-day Python training program**. This repository covers the fundamentals of Python, from variables, data types and operators to conditional statements and looping, with multiple approaches for several problems.
- 
+
 ---
- 
+
 ## 📌 About
- 
+
 This repository documents my day-by-day learning during the training. Each program is kept as a separate file with comments, and wherever possible, alternative methods are included to compare different ways of solving the same problem.
- 
+
 > **Note:** Some programs use `match-case`, which requires **Python 3.10 or above**.
- 
+
 ---
- 
+
 ## 📚 Topics Learned
- 
+
 ### 1. Python Basics
 - Introduction to Python
 - Variables
 - Keywords
 - Input and output functions
 - Type casting
- 
+
 ### 2. Data Types
 - Numeric: `int`, `float`, `complex`
 - Boolean: `bool`
@@ -28,7 +28,7 @@ This repository documents my day-by-day learning during the training. Each progr
 - Collections: `list`, `tuple`, `set`
 - Mapping: `dict` (dictionaries / maps)
 - Sequence: `range`
- 
+
 ### 3. Operators
 - Assignment operators
 - Arithmetic operators
@@ -36,29 +36,33 @@ This repository documents my day-by-day learning during the training. Each progr
 - Logical operators
 - Bitwise operators: AND, OR, XOR, left shift, right shift, negation (NOT), bit masking
 - Conditional (ternary) operator
- 
+
 ### 4. Conditional Statements
 - `if`
 - `if-else`
 - `elif`
 - Nested `if`
 - `match-case` (switch)
- 
+
 ### 5. Looping / Iteration Statements
 - `while` loop ✅ (completed)
-- `for` loop with `range()` (basics practiced)
- 
+- `for` loop with `range()`
+- Nested loops
+- `break`, `continue` and `pass` statements
+- `for-else` (loop `else` block)
+- Pattern printing (stars, numbers, alphabets)
+
 ### 6. Built-in Functions
 - `ord()`, `chr()`
 - `bin()`, `oct()`, `hex()`
 - `any()`, `all()`
 - `eval()`
 - `isinstance()`
- 
+
 ---
- 
+
 ## 📂 Repository Structure
- 
+
 ```
 Python_Training/
 │
@@ -84,25 +88,38 @@ Python_Training/
 │
 ├── perfect_number.py               # Perfect number check (homework)
 ├── abundent_number.py              # Abundant number check (homework)
-└── deficiend_number.py             # Deficient number check (homework)
+├── deficiend_number.py             # Deficient number check (homework)
+│
+└── Day_3/
+    ├── QAW_1.py                    # Perfect / Abundant / Deficient number
+    ├── QAW_2.PY                    # Prime factors of a number
+    ├── QAW_3.py                    # Count of active (1) bits
+    ├── QAW_4.py                    # Count of inactive (0) bits
+    ├── QAW_5.py                    # Prime number check (5 methods)
+    ├── QAW_6.py                    # Armstrong number check
+    ├── break,continue,pass.py      # break, continue and pass statements
+    └── Patterns/                   # 27 pattern printing programs
+        ├── 01_single_star.py
+        ├── ...
+        └── 27_horizontal_zigzag_numbers.py
 ```
- 
+
 ---
- 
+
 ## 📘 Program Index
- 
+
 ### 🔹 Output Formatting
 | File | Description |
 |---|---|
 | `file1.py` | Five ways to print values: separator, concatenation, `%` specifiers, `.format()` (with indexing), and f-strings |
- 
+
 ### 🔹 Operators (WAP)
 | File | Description |
 |---|---|
 | `WAP1_math_operations.py` | Addition, subtraction, multiplication, division, floor division, modulus, power |
 | `WAP2_Relational_operators.py` | `>`, `<`, `>=`, `<=`, `==`, `!=` on two integers |
 | `WAP3_Logical_operators.py` | Logical operations on integer inputs *(in progress)* |
- 
+
 ### 🔹 Conditional Statements (QAW)
 | File | Description |
 |---|---|
@@ -113,7 +130,7 @@ Python_Training/
 | `QAW5.PY` | Odd/even check using the bitwise `&` operator |
 | `QAW6_Electricity_Bill.py` | Calculates the bill using unit-based slab rates |
 | `QAW7_isinstance.py` | Demonstrates `isinstance()` with single and multiple types |
- 
+
 ### 🔹 Looping / Iteration Statements (QAW)
 | File | Description |
 |---|---|
@@ -123,37 +140,82 @@ Python_Training/
 | `QAW11.py` | Counts the number of digits (handles negative numbers) |
 | `QAW12.py` | Reverses a number (handles negative numbers) |
 | `QAW13.py` | Prints factors of a number with two methods |
- 
+
 ### 🔹 Number Classification (Homework)
 | File | Description |
 |---|---|
 | `perfect_number.py` | Checks if a number is a **Perfect Number** (sum of proper factors equals the number) |
 | `abundent_number.py` | Checks if a number is an **Abundant Number** (sum of proper factors is greater than the number) |
 | `deficiend_number.py` | Checks if a number is a **Deficient Number** (sum of proper factors is less than the number) |
- 
+
+### 📅 Day 3
+
+#### 🔹 Number Programs and Loop Control
+| File | Description |
+|---|---|
+| `Day_3/QAW_1.py` | Finds whether a number is Perfect, Abundant or Deficient in a single program |
+| `Day_3/QAW_2.PY` | Prints the prime factors of a number using nested `while` loops |
+| `Day_3/QAW_3.py` | Counts active (set) bits of a number using bitwise AND and right shift |
+| `Day_3/QAW_4.py` | Counts inactive bits using the `not` operator and using `log2()` |
+| `Day_3/QAW_5.py` | Checks for a prime number using 5 methods, including `for-else` and the square root method |
+| `Day_3/QAW_6.py` | Checks for an Armstrong number using `log10()` to find the number of digits |
+| `Day_3/break,continue,pass.py` | Demonstrates `break`, `continue` and `pass` with `while` loop examples |
+
+#### 🔹 Pattern Programs (`Day_3/Patterns/`)
+| Category | Programs |
+|---|---|
+| Basic stars and squares | `01_single_star`, `02_ten_stars_same_line`, `03_square_10x10`, `04_square_user_input` |
+| Triangles | `05_lower_left_triangle`, `10_right_aligned_triangle`, `13_upper_left_triangle`, `15_left_triangle_stars_2_4_6`, `16_left_triangle_stars_1_3_5`, `17_right_slanted_triangle` |
+| Hollow patterns | `06_hollow_square`, `07_hollow_lower_left_triangle`, `11_hollow_lower_right_triangle`, `12_hollow_upper_right_triangle`, `14_hollow_upper_left_triangle` |
+| Parallelograms | `08_parallelogram_right_slant`, `09_parallelogram_left_slant` |
+| Pyramids and diamonds | `18_pyramid_christmas_tree`, `19_inverted_pyramid`, `20_diamond`, `21_hourglass` |
+| Numbers and alphabets | `22_square_row_numbers`, `23_square_column_numbers`, `24_triangle_row_numbers`, `25_rectangle_numbers_0_to_n`, `26_alphabet_rows_square`, `27_horizontal_zigzag_numbers` |
+
 ---
- 
+
 ## 💡 Sample Programs
- 
+
 ### Electricity Bill Calculation
 Slab rates used in `QAW6_Electricity_Bill.py`:
- 
+
 | Units Consumed | Rate per Unit |
 |---|---|
 | First 50 units | ₹2 |
 | Next 100 units | ₹3 |
 | Next 100 units | ₹5 |
 | Above 250 units | ₹10 |
- 
+
 ### Perfect, Abundant and Deficient Numbers
 The sum of all proper factors (factors excluding the number itself) is compared with the number:
- 
+
 | Type | Condition | Example |
 |---|---|---|
 | Perfect | sum of factors `==` number | 6 → 1 + 2 + 3 = 6 |
 | Abundant | sum of factors `>` number | 12 → 1 + 2 + 3 + 4 + 6 = 16 |
 | Deficient | sum of factors `<` number | 8 → 1 + 2 + 4 = 7 |
- 
+
+### Pyramid Pattern (`18_pyramid_christmas_tree.py`)
+```
+        * 
+      * * * 
+    * * * * * 
+  * * * * * * * 
+* * * * * * * * * 
+```
+
+### Diamond Pattern (`20_diamond.py`)
+```
+        *
+      * * *
+    * * * * *
+  * * * * * * *
+* * * * * * * * *
+  * * * * * * *
+    * * * * *
+      * * *
+        *
+```
+
 ### Reverse a Number (while loop)
 ```python
 num = int(input())
@@ -163,59 +225,63 @@ while num > 0:
     num //= 10
 print(rev)
 ```
- 
+
 ---
- 
+
 ## ▶️ How to Run
- 
+
 1. **Clone the repository**
    ```bash
    git clone https://github.com/vamsidhar-reddy-81/Python_Training.git
    cd Python_Training
    ```
- 
+
 2. **Run any program**
    ```bash
    python QAW4_Leapyear.py
    ```
- 
+
 3. Enter the input values when prompted.
- 
+
 ---
- 
+
 ## 🎯 Learning Outcomes
- 
+
 - Understanding Python syntax, variables, data types and type casting
 - Using different output formatting techniques
 - Working with arithmetic, relational, logical and bitwise operators
 - Writing clean conditional logic and comparing multiple approaches
 - Solving number-based problems (digits, factors, perfect / abundant / deficient numbers) using `while` loops
+- Controlling loop flow with `break`, `continue` and `pass`
+- Using nested loops to build star, number and alphabet patterns
+- Working with bits: counting active and inactive bits of a number
 - Building problem-solving habits through daily practice
- 
+
 ---
- 
+
 ## 🚧 Progress
- 
+
 This repository is updated regularly as the training continues.
- 
+
 - [x] Basics, variables and data types
 - [x] Input / output and type casting
 - [x] Operators (including bitwise)
 - [x] Conditional statements
 - [x] `while` loop
+- [x] `for` loop, nested loops and patterns
+- [x] `break`, `continue`, `pass`
 - [ ] Upcoming topics *(to be added)*
- 
+
 ---
- 
+
 ## 👤 Author
- 
+
 **Morreddy gari Vamsidhar Reddy**
- 
+
 - 🔗 [LinkedIn](https://www.linkedin.com/in/morreddy-gari-vamsidharreddy-4b0640378)
 - 💻 [GitHub](https://github.com/vamsidhar-reddy-81)
-- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/My-Portfolio/)
- 
+- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/VamsidharReddy-Portfolio/)
+
 ---
- 
+
 ⭐ If you find this repository helpful, consider giving it a star!
- 
