@@ -1,12 +1,16 @@
 #  Python Training
 
-A collection of Python programs written during my **10-day Python training program**. This repository covers the fundamentals of Python, from variables, data types and operators to conditional statements and looping, with multiple approaches for several problems.
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python logo" width="90" height="90">
+</p>
+
+
+A collection of Python programs written during my **10-day Python training program**. This repository covers the fundamentals of Python, from variables, data types and operators to conditional statements, looping, collections and functions, with multiple approaches for several problems.
 
 ---
 
 ## 📌 About
 
-This repository documents my day-by-day learning during the training. Each program is kept as a separate file with comments, and wherever possible, alternative methods are included to compare different ways of solving the same problem.
+This repository documents my day-by-day learning during the training. Each program is kept as a separate file (`.py` programs and `.ipynb` Jupyter notebooks) with comments, and wherever possible, alternative methods are included to compare different ways of solving the same problem.
 
 > **Note:** Some programs use `match-case`, which requires **Python 3.10 or above**.
 
@@ -58,6 +62,45 @@ This repository documents my day-by-day learning during the training. Each progr
 - `any()`, `all()`
 - `eval()`
 - `isinstance()`
+- `sum()`, `len()`, `sorted()`, `reversed()`, `min()`, `max()`
+- `zip()`, `enumerate()`, `map()`, `filter()`
+
+### 7. Strings
+- `isdecimal()`, `isdigit()`, `isnumeric()`
+- `join()`, `replace()`, `count()`, `find()`
+
+### 8. Lists
+- Adding values: `append()`, `extend()`, `insert()`
+- Removing values: `remove()`, `pop()`, `clear()`
+- `index()`, `count()`, `sort()`, `reverse()`
+- Copying: view copy, shallow copy and deep copy
+- Indexing (positive and negative) and slicing
+- Largest, smallest and second largest value of a list
+- List comprehension
+
+### 9. Tuples
+- Creating tuples, single-element tuples, immutability
+- `count()`, `index()`, slicing
+- Tuple comprehension (generator inside `tuple()`)
+
+### 10. Sets and Frozen Sets
+- `add()`, `update()`, `pop()`, `remove()`, `discard()`
+- `union()`, `intersection()`, `difference()`, `symmetric_difference()` and their `_update` versions
+- `issubset()`, `issuperset()`, `isdisjoint()`
+- Set operators `|`, `&`, `-`, `^`
+- `frozenset` (immutable set)
+
+### 11. Dictionaries
+- `get()`, `setdefault()`, `keys()`, `values()`, `items()`
+- `pop()`, `popitem()`
+- `OrderedDict` and `defaultdict`
+
+### 12. Functions
+- Defining and calling functions, `return` values
+- Positional, keyword and default arguments
+- Variable length arguments (`*args`, `**kwargs`), `/` and `*` in parameters
+- Lambda functions with `map()` and `filter()`
+- Packing and unpacking
 
 ---
 
@@ -102,6 +145,31 @@ Python_Training/
         ├── 01_single_star.py
         ├── ...
         └── 27_horizontal_zigzag_numbers.py
+```
+
+```
+Day_4/    # Strings and Lists
+├── 01_string_isdecimal_isdigit_isnumeric.py
+├── 02_string_join.py
+├── 03_string_replace.py
+├── 04_string_count.py
+├── 05_string_find.py
+├── 06_list_methods_slicing_comprehension.ipynb
+└── 07_builtin_functions_sum_len_sorted_min_max.ipynb
+
+Day_5/    # Tuples, Sets and Dictionaries
+├── 01_tuples_methods_and_slicing.ipynb
+├── 02_sets_methods_and_operators.ipynb
+├── 03_frozenset.ipynb
+├── 04_dictionaries_methods.ipynb
+├── 05_tuple_practice_programs.ipynb
+├── 06_set_practice_programs.ipynb
+└── 07_string_prefixes_and_sieve_of_eratosthenes.ipynb
+
+Day_6/    # Functions
+├── 01_functions_notes_and_concepts.ipynb
+├── 02_functions_practice_programs.ipynb
+└── 03_multiply_digits_in_each_word.py
 ```
 
 ---
@@ -171,6 +239,38 @@ Python_Training/
 | Pyramids and diamonds | `18_pyramid_christmas_tree`, `19_inverted_pyramid`, `20_diamond`, `21_hourglass` |
 | Numbers and alphabets | `22_square_row_numbers`, `23_square_column_numbers`, `24_triangle_row_numbers`, `25_rectangle_numbers_0_to_n`, `26_alphabet_rows_square`, `27_horizontal_zigzag_numbers` |
 
+### 📅 Day 4 - Strings and Lists
+
+| File | Description |
+|---|---|
+| `Day_4/01_string_isdecimal_isdigit_isnumeric.py` | Difference between `isdecimal()`, `isdigit()` and `isnumeric()` |
+| `Day_4/02_string_join.py` | Joins a list into a string with `join()` and fixes the `TypeError` for integer lists |
+| `Day_4/03_string_replace.py` | Replaces all or only the first few occurrences using `replace()` |
+| `Day_4/04_string_count.py` | Counts occurrences with `count()`, including start and end positions |
+| `Day_4/05_string_find.py` | Finds the index of a value with `find()`, including start and end positions |
+| `Day_4/06_list_methods_slicing_comprehension.ipynb` | List methods, copy types, indexing, largest / second largest value, list comprehension |
+| `Day_4/07_builtin_functions_sum_len_sorted_min_max.ipynb` | `sum()`, `len()`, `sorted()`, `reversed()`, `min()` and `max()` on collections |
+
+### 📅 Day 5 - Tuples, Sets and Dictionaries
+
+| File | Description |
+|---|---|
+| `Day_5/01_tuples_methods_and_slicing.ipynb` | Tuple creation, immutability, `count()`, `index()`, slicing and built-in functions |
+| `Day_5/02_sets_methods_and_operators.ipynb` | All set methods and the `\|`, `&`, `-`, `^` operators |
+| `Day_5/03_frozenset.ipynb` | Frozen set creation, methods and immutability |
+| `Day_5/04_dictionaries_methods.ipynb` | Dictionary methods, `OrderedDict` and `defaultdict` |
+| `Day_5/05_tuple_practice_programs.ipynb` | Index of the 2nd occurrence of a value, tuple comprehension |
+| `Day_5/06_set_practice_programs.ipynb` | Practice programs on set methods |
+| `Day_5/07_string_prefixes_and_sieve_of_eratosthenes.ipynb` | Prints all prefixes of a string and finds primes using the Sieve of Eratosthenes |
+
+### 📅 Day 6 - Functions
+
+| File | Description |
+|---|---|
+| `Day_6/01_functions_notes_and_concepts.ipynb` | Function syntax, rotating numbers, prime and circular prime, Adam number, lambda, `map()`, `filter()`, argument types, `zip()`, `enumerate()` |
+| `Day_6/02_functions_practice_programs.ipynb` | Practice programs: number of digits, rotation, prime, circular prime, reverse, Adam number, primes in a range |
+| `Day_6/03_multiply_digits_in_each_word.py` | Multiplies the digits of each word using `map()` and `filter()` |
+
 ---
 
 ## 💡 Sample Programs
@@ -216,6 +316,28 @@ The sum of all proper factors (factors excluding the number itself) is compared 
         *
 ```
 
+### List Comprehension (Day 4)
+```python
+# squares of even numbers and cubes of odd numbers from 1 to 10
+num = 10
+li = [itr**3 if itr & 1 else itr**2 for itr in range(1, num + 1)]
+print(li)   # [1, 4, 27, 16, 125, 36, 343, 64, 729, 100]
+```
+
+### Prime Number Function (Day 6)
+```python
+def isPrime(num):
+    if num <= 1:
+        return False
+    if num % 2 == 0:
+        return num == 2
+    from math import isqrt
+    return all(num % itr != 0 for itr in range(3, isqrt(num) + 1, 2))
+
+print(list(filter(isPrime, range(1, 31))))
+# [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+```
+
 ### Reverse a Number (while loop)
 ```python
 num = int(input())
@@ -243,6 +365,8 @@ print(rev)
 
 3. Enter the input values when prompted.
 
+4. **Open a notebook** (`.ipynb` files in `Day_4`, `Day_5`, `Day_6`) in VS Code or Jupyter Notebook and use **Run All**.
+
 ---
 
 ## 🎯 Learning Outcomes
@@ -255,6 +379,9 @@ print(rev)
 - Controlling loop flow with `break`, `continue` and `pass`
 - Using nested loops to build star, number and alphabet patterns
 - Working with bits: counting active and inactive bits of a number
+- Using strings, lists, tuples, sets and dictionaries with their methods
+- Writing list comprehensions and lambda functions
+- Writing reusable functions with different types of arguments
 - Building problem-solving habits through daily practice
 
 ---
@@ -270,6 +397,9 @@ This repository is updated regularly as the training continues.
 - [x] `while` loop
 - [x] `for` loop, nested loops and patterns
 - [x] `break`, `continue`, `pass`
+- [x] Strings and lists (Day 4)
+- [x] Tuples, sets, frozen sets and dictionaries (Day 5)
+- [x] Functions, lambda, `map()` and `filter()` (Day 6)
 - [ ] Upcoming topics *(to be added)*
 
 ---
@@ -280,7 +410,7 @@ This repository is updated regularly as the training continues.
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/morreddy-gari-vamsidharreddy-4b0640378)
 - 💻 [GitHub](https://github.com/vamsidhar-reddy-81)
-- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/VamsidharReddy-Portfolio/)
+- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/My-Portfolio/)
 
 ---
 
