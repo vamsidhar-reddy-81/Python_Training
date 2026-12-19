@@ -410,7 +410,7 @@ This repository is updated regularly as the training continues.
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/morreddy-gari-vamsidharreddy-4b0640378)
 - 💻 [GitHub](https://github.com/vamsidhar-reddy-81)
-- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/My-Portfolio/)
+- 🌐 [Portfolio](https://vamsidhar-reddy-81.github.io/VamsidharReddy-Portfolio/)
 
 ---
 
