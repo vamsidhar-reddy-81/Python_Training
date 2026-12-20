@@ -1,9 +1,5 @@
-#  Python Training
-
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python logo" width="90" height="90">
-</p>
-
-
+# <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python logo" width="34" height="34"> Python Training
+ 
 A collection of Python programs written during my **10-day Python training program**. This repository covers the fundamentals of Python, from variables, data types and operators to conditional statements, looping, collections and functions, with multiple approaches for several problems.
 
 ---
