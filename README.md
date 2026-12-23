@@ -50,7 +50,8 @@ This repository documents my day-by-day learning during the training. Each progr
 - Nested loops
 - `break`, `continue` and `pass` statements
 - `for-else` (loop `else` block)
-- Pattern printing (stars, numbers, alphabets)
+- Pattern printing (stars, numbers, alphabets, butterfly, house, hollow and slanted shapes)
+- String prefix patterns and alphanumeric string printing
 
 ### 6. Built-in Functions
 - `ord()`, `chr()`
@@ -166,6 +167,18 @@ Day_6/    # Functions
 ├── 01_functions_notes_and_concepts.ipynb
 ├── 02_functions_practice_programs.ipynb
 └── 03_multiply_digits_in_each_word.py
+
+Pattern_Practice/    # Pattern printing practice
+├── 01_patterns_topic_all_patterns.py
+├── 02_star_and_number_patterns.ipynb
+├── 03_inverted_number_triangle.py
+├── 04_inverted_alphabet_triangle.py
+├── 05_string_prefix_pattern.py
+├── 06_pyramid_star_pattern.py
+├── 07_house_pattern_with_letters.py
+├── 08_butterfly_patterns.ipynb
+├── 09_star_butterfly_own_creation.ipynb
+└── 10_alphanumeric_printing.ipynb
 ```
 
 ---
@@ -267,6 +280,21 @@ Day_6/    # Functions
 | `Day_6/02_functions_practice_programs.ipynb` | Practice programs: number of digits, rotation, prime, circular prime, reverse, Adam number, primes in a range |
 | `Day_6/03_multiply_digits_in_each_word.py` | Multiplies the digits of each word using `map()` and `filter()` |
 
+### 📅 Pattern Practice
+
+| File | Description |
+|---|---|
+| `Pattern_Practice/01_patterns_topic_all_patterns.py` | All basic patterns in one file: squares, triangles, hollow shapes, pyramid, diamond, sandclock, number and character patterns, zig-zag |
+| `Pattern_Practice/02_star_and_number_patterns.ipynb` | Star and number triangles, inverted and right aligned triangles, pyramid, parallelograms |
+| `Pattern_Practice/03_inverted_number_triangle.py` | Inverted triangle where every row prints its row number |
+| `Pattern_Practice/04_inverted_alphabet_triangle.py` | Inverted triangle of alphabets (A B C D E, A B C D, ...) |
+| `Pattern_Practice/05_string_prefix_pattern.py` | Prints all the prefixes of a string |
+| `Pattern_Practice/06_pyramid_star_pattern.py` | Pyramid (Christmas tree) of stars |
+| `Pattern_Practice/07_house_pattern_with_letters.py` | House shape made of the letter A (roof, walls and floor) |
+| `Pattern_Practice/08_butterfly_patterns.ipynb` | Butterfly patterns with constant numbers and with even / odd numbers |
+| `Pattern_Practice/09_star_butterfly_own_creation.ipynb` | Star butterfly pattern created by myself |
+| `Pattern_Practice/10_alphanumeric_printing.ipynb` | Extracts letters from `A3B4C7` and expands `A3B5D7` with alternating case |
+
 ---
 
 ## 💡 Sample Programs
@@ -334,6 +362,19 @@ print(list(filter(isPrime, range(1, 31))))
 # [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 ```
 
+### Butterfly Pattern (`Pattern_Practice/08_butterfly_patterns.ipynb`)
+```
+ 2                          1
+ 2  4                    3  1
+ 2  4  6              5  3  1
+ 2  4  6  8        7  5  3  1
+ 2  4  6  8 10  9  7  5  3  1
+ 2  4  6  8        7  5  3  1
+ 2  4  6              5  3  1
+ 2  4                    3  1
+ 2                          1
+```
+
 ### Reverse a Number (while loop)
 ```python
 num = int(input())
@@ -375,6 +416,7 @@ print(rev)
 - Controlling loop flow with `break`, `continue` and `pass`
 - Using nested loops to build star, number and alphabet patterns
 - Working with bits: counting active and inactive bits of a number
+- Printing star, number, alphabet, butterfly and house patterns using nested loops
 - Using strings, lists, tuples, sets and dictionaries with their methods
 - Writing list comprehensions and lambda functions
 - Writing reusable functions with different types of arguments
@@ -396,6 +438,7 @@ This repository is updated regularly as the training continues.
 - [x] Strings and lists (Day 4)
 - [x] Tuples, sets, frozen sets and dictionaries (Day 5)
 - [x] Functions, lambda, `map()` and `filter()` (Day 6)
+- [x] Pattern printing practice
 - [ ] Upcoming topics *(to be added)*
 
 ---
